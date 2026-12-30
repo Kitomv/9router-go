@@ -121,7 +121,7 @@ func RegisterAll() {
 	Register("baidu", func() Executor { return ForwardOpenAI })
 	Register("bazaarlink", func() Executor { return ForwardOpenAI })
 	Register("bluesminds", func() Executor { return ForwardOpenAI })
-	Register("devin-cli", func() Executor { return ForwardOpenAI })
+	Register("devin-cli", func() Executor { return ForwardDevinACP })
 	// agy-acp drives the official agy CLI over Agent Client Protocol (stdio
 	// JSON-RPC). It is distinct from the HTTP antigravity provider.
 	Register("agy-acp", func() Executor { return ForwardAGYACP })
