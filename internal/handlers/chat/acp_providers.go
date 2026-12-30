@@ -9,7 +9,7 @@ package chat
 // valid, and the chat layer must not refuse the request for one.
 func isACPProvider(provider string) bool {
 	switch provider {
-	case "agy-acp", "opencode-acp":
+	case "agy-acp", "devin-cli", "opencode-acp":
 		return true
 	default:
 		return false
